@@ -6,5 +6,5 @@ Brand-new multi-page website for **Fati Fast Truck Dispatching**, built to outpe
 - **Phone:** (909) 265-4696
 - **Email:** fatifastbusiness.companyllc@gmail.com
 - **Tech:** Static HTML/CSS/JS (GitHub Pages). Forms deliver via FormSubmit to the company email. Carrier setup accepts 4 documents (MC authority, W-9, COI, NOA/voided check), 10 MB combined.
-- **Images:** Equipment photos are served from the existing Fati-Fast repository (`khalidkhan-dev.github.io/Fati-Fast/images/`). Move them into this repo later if the old repo is ever retired.
+- **Images:** Premium AI-generated truck imagery created for this redesign lives in `assets/img/` — no images or styling were reused from the previous Fati Fast website.
 - **Before launch:** Submit one test contact message and one test carrier setup, confirm the FormSubmit activation email in the company inbox, and verify attachments arrive. Confirm the dispatch fee percentage, cancellation terms, and any address/hours before adding them to the site.
