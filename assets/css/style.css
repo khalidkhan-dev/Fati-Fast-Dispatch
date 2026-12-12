@@ -327,3 +327,5 @@ footer .logo-mark{background:#fff;border-color:transparent}
 .faq-item.open{border-color:#f0d27a;box-shadow:0 14px 32px rgba(7,24,43,.09)}
 .faq-a{color:var(--mut);line-height:1.75}
 .faq-item.open .faq-a{padding:2px 24px 24px}
+.faq-a{padding:0 24px;opacity:0;transition:max-height .45s ease,padding .45s ease,opacity .35s ease}
+.faq-item.open .faq-a{padding:2px 24px 24px;opacity:1}
