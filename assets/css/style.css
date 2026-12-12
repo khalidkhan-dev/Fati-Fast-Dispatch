@@ -27,12 +27,12 @@ h2{font-size:clamp(2.3rem,4.6vw,3.7rem);font-weight:800;text-transform:uppercase
 h3{font-size:1.55rem;font-weight:700;letter-spacing:.02em}
 p{margin:0 0 14px}
 .wrap{max-width:1280px;margin:auto;padding:0 24px}
-section{padding:96px 0;position:relative}
+section{padding:80px 0;position:relative}
 :focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
 .eyebrow{display:inline-flex;align-items:center;gap:9px;text-transform:uppercase;letter-spacing:.18em;font-size:.92rem;font-weight:700;color:#8a6100;
 background:linear-gradient(120deg,rgba(255,247,224,.9),rgba(255,255,255,.55));backdrop-filter:blur(10px);
 border:1px solid rgba(255,193,7,.55);padding:8px 16px;border-radius:999px;margin-bottom:18px;box-shadow:var(--shadow-sm)}
-.eyebrow::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--amber);box-shadow:0 0 12px var(--amber);animation:pulse 1.8s infinite}
+.eyebrow::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--amber);box-shadow:0 0 12px var(--amber);}
 .lead{font-size:1.18rem;color:var(--muted);max-width:740px}
 .center{text-align:center}.center .lead{margin-inline:auto}
 .btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:16px 30px;border-radius:999px;
@@ -82,10 +82,10 @@ border-radius:16px;box-shadow:var(--shadow);padding:10px;min-width:262px;opacity
 .burger{display:none;background:linear-gradient(145deg,var(--teal),var(--navy2));color:#fff;border:0;border-radius:13px;width:50px;height:50px;font-size:1.35rem;cursor:pointer;box-shadow:var(--shadow-sm)}
 /* hero — 3D glass scene */
 .hero{position:relative;padding:0;color:#fff;background:var(--navy);overflow:hidden;perspective:1200px}
-.hero-bg{position:absolute;inset:-4%;width:108%;height:108%;object-fit:cover;opacity:.92;animation:heroZoom 22s ease-in-out infinite alternate;will-change:transform}
+.hero-bg{position:absolute;inset:-4%;width:108%;height:108%;object-fit:cover;object-position:72% 62%;opacity:.96;animation:heroZoom 22s ease-in-out infinite alternate;will-change:transform}
 @keyframes heroZoom{from{transform:scale(1) translateY(0)}to{transform:scale(1.09) translateY(-14px)}}
 .hero::before{content:"";position:absolute;inset:0;z-index:1;
-background:linear-gradient(94deg,rgba(7,24,43,.94) 12%,rgba(7,24,43,.62) 50%,rgba(15,76,92,.14) 82%),
+background:linear-gradient(94deg,rgba(7,24,43,.92) 10%,rgba(7,24,43,.5) 48%,rgba(15,76,92,.08) 82%),
 linear-gradient(0deg,rgba(7,24,43,.75),transparent 42%)}
 .hero::after{content:"";position:absolute;z-index:1;width:640px;height:640px;border-radius:50%;right:-160px;top:-220px;
 background:radial-gradient(circle,rgba(255,193,7,.34),transparent 65%);filter:blur(10px);animation:floatOrb 9s ease-in-out infinite alternate}
@@ -121,8 +121,8 @@ box-shadow:0 34px 80px rgba(0,0,0,.42),inset 0 1px 0 #fff;transform-style:preser
 background:rgba(13,38,61,.52);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.42);
 box-shadow:0 20px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.5);animation:chipFloat 5.5s ease-in-out infinite alternate}
 .glass-chip strong{color:var(--amber2)}
-.chip-a{top:-26px;right:26px;transform:rotate(3deg)}
-.chip-b{bottom:-24px;left:-18px;transform:rotate(-3deg);animation-delay:1.4s}
+.chip-a{top:-38px;right:-14px;transform:rotate(3deg)}
+.chip-b{bottom:-36px;left:-30px;transform:rotate(-3deg);animation-delay:1.4s}
 @keyframes chipFloat{from{margin-top:0}to{margin-top:-14px}}
 /* marquee */
 .marquee{background:linear-gradient(90deg,#f5a623,var(--amber),#f5a623);color:var(--navy);overflow:hidden;padding:15px 0;
@@ -272,7 +272,7 @@ footer a:hover{color:var(--amber2);padding-left:4px}
 .float-call{display:none}
 .mobile-bar{display:none}
 /* reveal animations */
-.reveal{opacity:0;transform:translateY(38px) rotateX(7deg);transition:opacity .85s cubic-bezier(.2,.8,.3,1),transform .85s cubic-bezier(.2,.8,.3,1)}
+.reveal{opacity:0;transform:translateY(24px) rotateX(5deg);transition:opacity .85s cubic-bezier(.2,.8,.3,1),transform .85s cubic-bezier(.2,.8,.3,1)}
 .reveal.in{opacity:1;transform:none}
 @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 /* modal */
