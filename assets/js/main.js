@@ -176,3 +176,10 @@ document.querySelectorAll(".grid").forEach(grid=>{
   [...grid.children].forEach((child,i)=>{if(child.classList.contains("reveal"))child.style.transitionDelay=(i%3)*0.12+"s";});
 });
 })();
+
+// Mobile: Services submenu collapsed by default, tap to toggle
+document.querySelectorAll(".has-drop > a").forEach(a=>{
+  a.addEventListener("click",e=>{
+    if(innerWidth<=1020){e.preventDefault();a.parentElement.classList.toggle("open-drop");}
+  });
+});
