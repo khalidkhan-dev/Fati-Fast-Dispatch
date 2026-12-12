@@ -408,3 +408,6 @@ h2{letter-spacing:.5px}
 .eq-card.plain .eq-body h3{color:var(--ink);font-size:30px;text-shadow:none}
 .eq-card.plain .eq-body p{color:var(--mut)}
 .eq-card.plain:hover img{transform:scale(1.06)}
+.eq-body{display:flex;flex-direction:column;align-items:flex-start}
+.eq-link{width:auto}
+.hero::after{background:linear-gradient(94deg,rgba(5,15,29,.94) 8%,rgba(5,15,29,.72) 46%,rgba(5,15,29,.18) 80%)}
