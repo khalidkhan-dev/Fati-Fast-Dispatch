@@ -292,3 +292,11 @@ footer a:hover{color:var(--amber2);padding-left:5px}
  html{scroll-behavior:auto}
  .reveal{opacity:1;transform:none}
 }
+/* cohesion fixes */
+.center .eyebrow{display:flex;width:fit-content;margin:0 auto 20px}
+.center h2{display:block}
+.center h2::after{left:50%}
+.stat b span{font:inherit;color:inherit}
+.float-call{display:none!important}
+.live{white-space:nowrap}
+footer .btn{margin:0 0 12px}
