@@ -325,3 +325,5 @@ footer .logo-mark{background:#fff;border-color:transparent}
 @media(max-width:640px){.logo-full{height:48px}.logo-badge .logo-full{height:54px}}
 .faq-item.open .faq-a{max-height:320px}
 .faq-item.open{border-color:#f0d27a;box-shadow:0 14px 32px rgba(7,24,43,.09)}
+.faq-a{color:var(--mut);line-height:1.75}
+.faq-item.open .faq-a{padding:2px 24px 24px}
