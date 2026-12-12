@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://khalidkhan-dev.github.io/Fati-Fast-Dispatch/sitemap.xml
